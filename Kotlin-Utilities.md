@@ -1,4 +1,3 @@
-### Kotlin Utilities
 - [Gradle Dependencies]()
 - [Coroutines]()
 - [Observables]()
