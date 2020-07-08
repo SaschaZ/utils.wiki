@@ -1,4 +1,4 @@
-- [Gradle Dependencies]()
+- [Gradle Dependencies](https://github.com/SaschaZ/utils/wiki/Gradle-Dependencies)
 - [Coroutines]()
 - [Observables]()
 - [State Machine]()
