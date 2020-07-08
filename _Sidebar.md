@@ -1,4 +1,4 @@
-# Kotlin Utilities
+# [Kotlin Utilities](https://github.com/SaschaZ/utils/wiki/Kotlin-Utilities)
 - [Gradle Dependencies](https://github.com/SaschaZ/utils/wiki/Gradle-Dependencies)
 - [Coroutines](https://github.com/SaschaZ/utils/wiki/Coroutines)
 - [Observables](https://github.com/SaschaZ/utils/wiki/Observables)
