@@ -1,4 +1,6 @@
-State machine with the following features:
+## State Machine
+
+Finite State Machine with the following features:
 - maps actions to incoming events (event condition) and state changes (state condition)
 - events and states can contain dynamic data instances that can be referenced in any condition
 - DSL for defining event and state conditions
