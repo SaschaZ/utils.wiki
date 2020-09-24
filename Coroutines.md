@@ -2,6 +2,8 @@
 
 This library provides coroutine scope implementations and wrapper for the default coroutine builders.
 
+<br>
+
 ### **Scopes**
 
 Jetbrains only provides the [CoroutineScope](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-coroutine-scope/) interface without any implementations. Therefore the `core` module provides the following [CoroutineScope](https://kotlin.github.io/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-coroutine-scope/) implementations:
@@ -172,10 +174,6 @@ fun someErrorCallback() {
 #### Blocking
 
 Blocking method calls can be executed with [<u>`executeNativeBlocking`</u>](https://github.com/SaschaZ/utils/blob/2.3.0-beta-3/core/src/main/kotlin/dev/zieger/utils/coroutines/Blocking.kt#L11). This will suspend the current coroutine and executes the blocking call inside a static thread pool.
-
-<br>
-
-#### Timeout
 
 
 

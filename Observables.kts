@@ -35,9 +35,11 @@ val observable = Observable(0) {
     println("Observer0: `$propertyName` changed from $previousValue to $value")
 }
 var testValue by observable
-observable.observe { 
+val unObserve = observable.observe { 
     println("Observer1: `$propertyName` changed from $previousValue to $value")
-    value = 100
 }
 testValue = 1
 testValue = 2
+
+unObserve()
+testValue = 3

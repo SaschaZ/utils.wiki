@@ -1,7 +1,5 @@
 ## Time and Duration
 
-<br>
-
 ### Arithmetic operators
 
 ```kotlin

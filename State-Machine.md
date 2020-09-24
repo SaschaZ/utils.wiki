@@ -1,4 +1,4 @@
-## State Machine
+## **State Machine**
 
 Finite State Machine with the following features:
 - maps actions to incoming events (event condition) and state changes (state condition)
@@ -6,6 +6,7 @@ Finite State Machine with the following features:
 - DSL for defining event and state conditions
 - full Coroutine support
 
+<br>
 
 ### **Define [<u>`Event`</u>](https://github.com/SaschaZ/utils/blob/2.3.0-beta-3/core/src/main/kotlin/dev/zieger/utils/statemachine/conditionelements/Master.kt#L23)s, [<u>`State`</u>](https://github.com/SaschaZ/utils/blob/2.3.0-beta-3/core/src/main/kotlin/dev/zieger/utils/statemachine/conditionelements/Master.kt#L44)s and [<u>`Data`</u>](https://github.com/SaschaZ/utils/blob/2.3.0-beta-3/core/src/main/kotlin/dev/zieger/utils/statemachine/conditionelements/Slave.kt#L14)**
 
